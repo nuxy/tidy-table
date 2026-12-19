@@ -6,8 +6,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 
 ## [4.0.0] - 2023-05-04
 
-### Changed
-
 The following items are **breaking changes** and not supported in prior releases.
 
 - Updated future releases to be installed via [NPM](https://npmjs.com) vs [Bower](https://bower.io) (legacy only).
@@ -19,24 +17,15 @@ The following items are **breaking changes** and not supported in prior releases
 
 ## [4.0.4] - 2023-05-12
 
-### Changed
-
-### Demo
-
-- Fixed menu alignment in Chrome.
-- Expand table to 100% width.
+- Fixed demo menu alignment in Chrome.
+- Expand demo table to 100% width.
 
 ## [4.0.5] - 2023-08-07
 
-NPM dependency security updates.
-
-### Documentation
-
+- NPM dependency security updates.
 - Added [React](https://github.com/nuxy/react-tidy-table)/[Vue](https://github.com/nuxy/vue-tidy-table) install examples.
 
 ## [4.0.6] - 2023-10-06
-
-### Changed
 
 - Replaced/removed deprecated dependencies
 
@@ -51,10 +40,7 @@ NPM dependency security updates.
 
 ## [4.0.9] - 2024-02-29
 
-NPM security update ([CVE-2023-42282](https://github.com/advisories/GHSA-78xj-cgh5-2h22))
-
-## Updated
-
+- NPM security update ([CVE-2023-42282](https://github.com/advisories/GHSA-78xj-cgh5-2h22))
 - Replaced Travis-CI with Github workflow
 
 ## [4.0.10] - 2024-07-04
