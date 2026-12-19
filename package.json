@@ -43,10 +43,5 @@
     "@wdio/spec-reporter": "^10.2.0",
     "eslint": "^10.17.0",
     "sass": "^2.2.0"
-  },
-  "overrides": {
-    "mocha": {
-      "serialize-javascript": "7.0.4"
-    }
   }
 }
