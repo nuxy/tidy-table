@@ -64,3 +64,11 @@ The following items are **breaking changes** and not supported in prior releases
 
 - Upgraded outdated NPM dependencies
 - NPM security updates
+
+## [4.1.0] - 2026-12-19
+
+- Upgraded @wdio to v10 major release
+- Upgraded SASS to v2 major release
+- Upgraded ESLint to v10 major release
+- Upgraded @node-minify to v11 major release
+- Upgraded Babel to v8 major release
