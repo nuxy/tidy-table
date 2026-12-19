@@ -42,7 +42,7 @@
     "@wdio/mocha-framework": "^9.27.0",
     "@wdio/spec-reporter": "^9.27.0",
     "eslint": "^10.17.0",
-    "sass": "^1.100.0"
+    "sass": "^2.2.0"
   },
   "overrides": {
     "got": "^12.0.0",
