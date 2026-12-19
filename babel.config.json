@@ -1,13 +1,7 @@
 {
   "presets": [
     [
-      "@babel/preset-env",
-      {
-        "loose": true,
-        "exclude": [
-          "@babel/plugin-proposal-dynamic-import"
-        ]
-      }
+      "@babel/preset-env"
     ]
   ]
 }
