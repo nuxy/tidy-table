@@ -5,6 +5,7 @@ demo
 eslint.config.js
 images/arrow.ai
 ISSUE_TEMPLATE.md
+SECURITY.md
 package.*
 test
 wdio.conf.js
