@@ -11,7 +11,8 @@ module.exports = defineConfig([
       parser: babelParser,
       parserOptions: {
         ecmaVersion: 2021,
-        sourceType: 'module'
+        sourceType: 'module',
+        requireConfigFile: false
       }
     },
     rules: {
